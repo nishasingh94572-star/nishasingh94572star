@@ -1,0 +1,653 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghoomakad — Jan 4th Cartoon &amp; Dynamic Roadtrip</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFFBF2',
+            'cream-dark': '#FFF3D9',
+            ink: '#141B29',
+            'ink-muted': '#475569',
+            teal: '#0E7C7B',
+            'teal-dark': '#095C5B',
+            sun: '#FF9F1C',
+            'sun-light': '#FFE8C2',
+            coral: '#D6383E',
+            mint: '#D8F3DC',
+            sky: '#E0F2FE',
+          },
+          fontFamily: {
+            display: ['"Fredoka"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"Fira Code"', 'monospace'],
+          },
+          boxShadow: {
+            pop: '4px 4px 0px #141B29',
+            'pop-lg': '6px 6px 0px #141B29',
+            'pop-sm': '2px 2px 0px #141B29',
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Fira+Code:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-cream text-ink font-body min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Neo-Cartoon Sticky Navbar -->
+    <header class="sticky top-0 z-30 bg-cream border-b-2 border-ink">
+      <div class="max-w-[1200px] mx-auto px-8 py-4 flex items-center justify-between gap-6">
+        <a href="#top" class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded-xl bg-sun border-2 border-ink shadow-pop-sm inline-flex items-center justify-center text-ink">
+            <span class="material-symbols-outlined text-2xl" aria-hidden="true">directions_bus</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display text-2xl font-bold text-ink leading-none">Ghoomakad</span>
+            <span class="font-mono text-xs text-teal font-semibold">JAN ROADTRIP</span>
+          </div>
+        </a>
+
+        
+
+        <a href="https://wa.me/919829012345?text=Hey%20Ghoomakad!%20I%20want%20to%20join%20the%20Jan%204th%20Sikar-Jaipur%20to%20Rishikesh%20trip!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-sun border-2 border-ink shadow-pop-sm hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-none transition-all font-body text-sm font-bold text-ink">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+          <span>Book on WhatsApp</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero Section with Live Countdown & Cartoon Illustration -->
+      <section class="max-w-[1200px] mx-auto px-8 py-12">
+        <div class="grid grid-cols-12 gap-8 items-center">
+          <div class="col-span-6 flex flex-col gap-6">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-mint border-2 border-ink shadow-pop-sm font-mono text-xs font-semibold text-ink tabular-nums">
+                <span class="material-symbols-outlined text-sm" aria-hidden="true">event</span>
+                DEPARTS 04 JAN 2027 · 5N/6D
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-coral border-2 border-ink shadow-pop-sm font-mono text-xs font-semibold text-white tabular-nums">
+                20+ STRANGER TRIP</span>
+            </div>
+
+            <h1 class="font-display text-5xl font-bold text-ink leading-tight text-balance">
+              Jaipur, Sikar &amp; Jhunjhunu se <span class="text-teal">Dehradun, Mussoorie</span> aur <span class="text-coral">Rishikesh</span>!
+            </h1>
+
+            <p class="font-body text-lg text-ink-muted max-w-prose text-pretty">
+              Saari jagah ghumenge bina kisi rush ke—FRI &amp; Robber's Cave, Kempty Falls &amp; Gun Hill, aur Ram Jhula &amp; Ganga Aarti. Youth crews aur solo travelers ke liye best winter roadtrip.
+            </p>
+
+            <!-- Live Countdown Widget -->
+            <div class="bg-cream-dark border-2 border-ink rounded-2xl p-4 shadow-pop flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="font-mono text-xs font-semibold text-teal uppercase">Departure Countdown</span>
+                <span class="font-display text-lg font-bold text-ink">Jan 4th · 07:30 PM</span>
+              </div>
+              <div class="flex items-center gap-2 tabular-nums">
+                <div class="bg-white border-2 border-ink rounded-xl px-3 py-1.5 text-center min-w-14">
+                  <div class="font-display text-xl font-bold text-ink" id="cd-days">22</div>
+                  <div class="font-mono text-[10px] text-ink-muted">DAYS</div>
+                </div>
+                <div class="bg-white border-2 border-ink rounded-xl px-3 py-1.5 text-center min-w-14">
+                  <div class="font-display text-xl font-bold text-ink" id="cd-hrs">07</div>
+                  <div class="font-mono text-[10px] text-ink-muted">HRS</div>
+                </div>
+                <div class="bg-white border-2 border-ink rounded-xl px-3 py-1.5 text-center min-w-14">
+                  <div class="font-display text-xl font-bold text-ink" id="cd-min">18</div>
+                  <div class="font-mono text-[10px] text-ink-muted">MIN</div>
+                </div>
+                <div class="bg-sun border-2 border-ink rounded-xl px-3 py-1.5 text-center min-w-14">
+                  <div class="font-display text-xl font-bold text-ink" id="cd-sec">47</div>
+                  <div class="font-mono text-[10px] text-ink font-semibold">SEC</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="#calculator" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-teal border-2 border-ink shadow-pop hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-pop-sm transition-all font-body text-base font-bold text-white">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">calculate</span>
+                <span>Calculate Fare · ₹8,499</span>
+              </a>
+              <a href="#itinerary" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white border-2 border-ink shadow-pop hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-pop-sm transition-all font-body text-base font-bold text-ink">
+                <span>See Day by Day Plan</span>
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_downward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Artwork Card -->
+          <div class="col-span-6">
+            <div class="bg-white border-2 border-ink rounded-3xl p-4 shadow-pop-lg flex flex-col gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBv3xKReskPiBwHWcWZ3JmnhW18snTk5Xd-G9R9IEoOhu3Vhar6L6mt7Arq6sYg0kKM05CGji5jRMCJibbpzmF6PwtZAilqKTC0g8h6J7eQ_DmkJLHEAEbfZzvf5vq_hOHuQgxdATZr6aQ9sGKa-oExjsXoSfhZO4wuMR9DqfHHVF9vHpvZtdziA3LW0O6SdW7hZKOQ0K3qzw70YQySeS5FVyWFu6Rjw066_aH3V1zEXrnycwpMgNHePznr5RAd85dGrg" alt="Young Indian friends laughing beside a white Tempo Traveller at a Himalayan mountain viewpoint" class="w-full h-80 object-cover rounded-2xl border-2 border-ink">
+              <div class="grid grid-cols-3 gap-3">
+                <div class="bg-sky border-2 border-ink rounded-xl p-3">
+                  <div class="font-mono text-xs text-ink-muted">BOARDING</div>
+                  <div class="font-display text-lg font-bold text-ink">JPR · SKR · JJN</div>
+                </div>
+                <div class="bg-sun-light border-2 border-ink rounded-xl p-3">
+                  <div class="font-mono text-xs text-ink-muted">ALL-IN FARE</div>
+                  <div class="font-display text-lg font-bold text-ink tabular-nums">From ₹6999</div>
+                </div>
+                <div class="bg-mint border-2 border-ink rounded-xl p-3">
+                  <div class="font-mono text-xs text-ink-muted">STOPS</div>
+                  <div class="font-display text-lg font-bold text-ink tabular-nums">6 Cities</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D Interactive 6-Stop Destination Route Map -->
+      <section id="route-explorer" class="bg-sky border-y-2 border-ink py-12">
+        <div class="max-w-[1200px] mx-auto px-8 flex flex-col gap-8">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span class="font-mono text-xs font-semibold text-teal-dark uppercase">3D Destination Route Map</span>
+              <h2 class="font-display text-4xl font-bold text-ink">Jaipur se Rishikesh · 3D Trail</h2>
+            </div>
+            <p class="font-body text-sm font-semibold text-ink-muted">Jaipur → Sikar → Jhunjhunu → Dehradun → Mussoorie → Rishikesh</p>
+          </div>
+
+          <!-- 3D Perspective Terrain Board -->
+          <div class="bg-white border-2 border-ink rounded-3xl p-6 shadow-pop-lg grid grid-cols-12 gap-6 items-center">
+            <div class="col-span-7 flex flex-col gap-4">
+              <div class="relative rounded-2xl border-2 border-ink bg-cream-dark p-6 overflow-hidden" style="perspective: 950px;">
+                <div class="relative rounded-2xl border-2 border-ink bg-mint p-5 shadow-pop" style="transform: rotateX(22deg) rotateZ(-2deg); transform-style: preserve-3d;">
+                  <!-- 3D Elevation SVG Route Path -->
+                  <svg viewBox="0 0 600 220" class="w-full h-48" aria-hidden="true">
+                    <path d="M 40 180 Q 130 155 170 140 T 270 115 T 380 80 T 470 40 T 555 95" fill="none" stroke="#141B29" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10"></path>
+                    <path d="M 40 180 Q 130 155 170 140 T 270 115 T 380 80 T 470 40 T 555 95" fill="none" stroke="#FF9F1C" stroke-width="3" stroke-linecap="round"></path>
+                  </svg>
+
+                  <!-- 3D Popping Pins -->
+                  <button type="button" data-route="jaipur" class="route-pin absolute left-[4%] bottom-[12%] px-3 py-1.5 rounded-xl border-2 border-ink bg-sun shadow-pop-sm font-display text-xs font-bold text-ink cursor-pointer transition-transform hover:-translate-y-1">
+                    1. Jaipur
+                  </button>
+                  <button type="button" data-route="sikar" class="route-pin absolute left-[22%] bottom-[26%] px-3 py-1.5 rounded-xl border-2 border-ink bg-white shadow-pop-sm font-display text-xs font-bold text-ink cursor-pointer transition-transform hover:-translate-y-1">
+                    2. Sikar
+                  </button>
+                  <button type="button" data-route="jhunjhunu" class="route-pin absolute left-[38%] bottom-[40%] px-3 py-1.5 rounded-xl border-2 border-ink bg-white shadow-pop-sm font-display text-xs font-bold text-ink cursor-pointer transition-transform hover:-translate-y-1">
+                    3. Jhunjhunu
+                  </button>
+                  <button type="button" data-route="dehradun" class="route-pin absolute left-[55%] top-[34%] px-3 py-1.5 rounded-xl border-2 border-ink bg-white shadow-pop-sm font-display text-xs font-bold text-ink cursor-pointer transition-transform hover:-translate-y-1">
+                    4. Dehradun
+                  </button>
+                  <button type="button" data-route="mussoorie" class="route-pin absolute left-[70%] top-[12%] px-3 py-1.5 rounded-xl border-2 border-ink bg-white shadow-pop-sm font-display text-xs font-bold text-ink cursor-pointer transition-transform hover:-translate-y-1">
+                    5. Mussoorie
+                  </button>
+                  <button type="button" data-route="rishikesh" class="route-pin absolute right-[4%] top-[40%] px-3 py-1.5 rounded-xl border-2 border-ink bg-white shadow-pop-sm font-display text-xs font-bold text-ink cursor-pointer transition-transform hover:-translate-y-1">
+                    6. Rishikesh
+                  </button>
+                </div>
+              </div>
+
+              <!-- 6-Stop Quick Selector Strip -->
+              <div class="grid grid-cols-6 gap-2" role="tablist" aria-label="Trip route stops">
+                <button type="button" data-route="jaipur" class="route-tab text-center py-2 px-2 rounded-xl border-2 border-ink bg-sun shadow-pop-sm font-display text-xs font-bold text-ink cursor-pointer">1. Jaipur</button>
+                <button type="button" data-route="sikar" class="route-tab text-center py-2 px-2 rounded-xl border-2 border-ink bg-white hover:bg-cream-dark font-display text-xs font-bold text-ink cursor-pointer">2. Sikar</button>
+                <button type="button" data-route="jhunjhunu" class="route-tab text-center py-2 px-2 rounded-xl border-2 border-ink bg-white hover:bg-cream-dark font-display text-xs font-bold text-ink cursor-pointer">3. Jhunjhunu</button>
+                <button type="button" data-route="dehradun" class="route-tab text-center py-2 px-2 rounded-xl border-2 border-ink bg-white hover:bg-cream-dark font-display text-xs font-bold text-ink cursor-pointer">4. Dehradun</button>
+                <button type="button" data-route="mussoorie" class="route-tab text-center py-2 px-2 rounded-xl border-2 border-ink bg-white hover:bg-cream-dark font-display text-xs font-bold text-ink cursor-pointer">5. Mussoorie</button>
+                <button type="button" data-route="rishikesh" class="route-tab text-center py-2 px-2 rounded-xl border-2 border-ink bg-white hover:bg-cream-dark font-display text-xs font-bold text-ink cursor-pointer">6. Rishikesh</button>
+              </div>
+            </div>
+
+            <!-- Dynamic Spotlight Panel -->
+            <div class="col-span-5 bg-cream-dark border-2 border-ink rounded-2xl p-6 shadow-pop flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-xs font-semibold text-teal uppercase" id="route-badge">STOP 01 · SINDHI CAMP, JAIPUR</span>
+                <h3 class="font-display text-2xl font-bold text-ink" id="route-title">Jaipur Crew Boarding &amp; Kickoff</h3>
+                <p class="font-body text-sm text-ink-muted" id="route-desc">Trip starts from Jaipur (Sindhi Camp / Narayan Singh Circle) at 06:30 PM on Jan 4th. Pick your window seat and roll toward Sikar.</p>
+              </div>
+              <div class="bg-white border-2 border-ink rounded-xl p-4 flex items-center justify-between gap-3">
+                <div>
+                  <div class="font-mono text-xs text-ink-muted">MUST-DO / HIGHLIGHT</div>
+                  <div class="font-display text-base font-bold text-ink" id="route-highlight">Morning Departure</div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Destination Cards with Full Sightseeing Lists -->
+      <section id="stops" class="max-w-[1200px] mx-auto px-8 py-12 flex flex-col gap-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <span class="font-mono text-xs font-semibold text-coral uppercase">Saari Jagah Explore Karenge</span>
+            <h2 class="font-display text-4xl font-bold text-ink">Best Sightseeing Places</h2>
+          </div>
+          <p class="font-body text-base text-ink-muted max-w-md">Handpicked spots across Dehradun, Mussoorie &amp; Rishikesh—with Jan weather &amp; bridge status checks.</p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 items-stretch">
+          <article class="h-full bg-white border-2 border-ink rounded-2xl p-5 shadow-pop flex flex-col gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAlQTkkMjqS6KVHbad0n8GzNio7KNyMKuyqxxCOb4y9HwYFF5WRvzeJvIufQnOdbf_13HgxRheMtu4JARDgeLmnyzXGe-cjEMieSTWwnoHHJuNuqy9z72aT7xi3NRAUx8duluhqMDFWg0X_n-SLPPAhkD-mW9PyRFpUJW7eUXkVstFCmEFgx7kbNT5Fzdea1P9_1MMFhtolXCBh8NMf_BRt_Lzbs7lWEd7ag20IdjQfNDUjtkvj9vz1eNm_tFkqMg" alt="Dehradun Forest Research Institute colonial arches and tall deodar pine trees" class="w-full h-44 object-cover rounded-xl border-2 border-ink">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-mint border-2 border-ink font-mono text-xs font-semibold text-ink">1. DEHRADUN</span>
+              <span class="font-mono text-xs text-ink-muted">640m ASL</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-ink">Dehradun Valley</h3>
+            <p class="font-body text-xs font-bold text-teal">Best Combo: FRI + Robber's Cave + Sahastradhara</p>
+            <ul class="font-body text-xs text-ink-muted flex flex-col gap-1 flex-1">
+              <li>• <strong>Forest Research Institute (FRI)</strong> – Architecture &amp; gardens</li>
+              <li>• <strong>Robber's Cave (Gucchupani)</strong> – Natural cave &amp; stream</li>
+              <li>• <strong>Sahastradhara</strong> – Natural springs &amp; views</li>
+              <li>• <strong>Mindrolling Monastery</strong> – Peaceful Great Stupa</li>
+              <li>• <strong>Tapkeshwar Mahadev</strong> – Cave temple</li>
+              <li>• <strong>Indira Market</strong> – Shopping &amp; local food</li>
+            </ul>
+          </article>
+
+          <article class="h-full bg-white border-2 border-ink rounded-2xl p-5 shadow-pop flex flex-col gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrACZWzCaFEvpZszR_GvFNVxpiC3LCje8PZFZsPEZt6FgJ4Os08O2u6nExa8XqxeEQdd7oViXbimNFykCceFvL-8lO_BvBsnQ4KwJpPrTclhzMGhpiwWbEuMZWZw3hEpbxalVUXWfKBQOwmEjwdlYr11b_pZbhObiteXLw8sxJ5PLElPvM5a8A8nBHhsUsAGraW9t66h57AGFgxTcs_Ld7g63dmJTjLSDN35ymYlPpBPDV52EBmbiUBdIlm-P5OL" alt="Golden winter sunset over Mussoorie mountain ridge and hillside cafes" class="w-full h-44 object-cover rounded-xl border-2 border-ink">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-sun-light border-2 border-ink font-mono text-xs font-semibold text-ink">2. MUSSOORIE</span>
+              <span class="font-mono text-xs text-ink-muted">2,005m ASL</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-ink">Mussoorie Hills</h3>
+            <p class="font-body text-xs font-bold text-teal">Best Combo: Kempty Falls + Company Garden + Mall Road + Gun Hill</p>
+            <ul class="font-body text-xs text-ink-muted flex flex-col gap-1 flex-1">
+              <li>• <strong>Mall Road</strong> – Cafes, shopping &amp; evening walk</li>
+              <li>• <strong>Gun Hill</strong> – Mountain &amp; valley views</li>
+              <li>• <strong>Kempty Falls</strong> – Popular waterfall (watch slippery paths)</li>
+              <li>• <strong>Lal Tibba</strong> – Scenic Himalayan viewpoint</li>
+              <li>• <strong>Company Garden</strong> – Garden &amp; leisure time</li>
+              <li>• <strong>Camel's Back Road</strong> – Nature walk &amp; scenery</li>
+            </ul>
+          </article>
+
+          <article class="h-full bg-white border-2 border-ink rounded-2xl p-5 shadow-pop flex flex-col gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNnPRwgDu7a6CCFia_8w4KaEqX3mUSgcvQEjkiAsojn4MdOSkA7HYcyEPEU1n1jgKxOo6g_flhjSsjU-RFvB0eV-LWcNLtmUXTBfx567qChsVeNobdjdupMt0_kv6xatk9-aKyjoqwVQC1b3t2fGe0s9bwOK1JltTDu-cDsFw2YVLOZIMSQ7ujmL5KRMi7T3vVVqHYDquMMkDXNdpalecH5AQDJjBVy3sAS6odNKdjv0xoMl-VnCHpnsDCfbPD5Q" alt="White-water rafting boat on turquoise Ganga river rapids in Rishikesh" class="w-full h-44 object-cover rounded-xl border-2 border-ink">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-sky border-2 border-ink font-mono text-xs font-semibold text-ink">3. RISHIKESH</span>
+              <span class="font-mono text-xs text-ink-muted">372m ASL</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-ink">Rishikesh Rapids</h3>
+            <p class="font-body text-xs font-bold text-teal">Best Combo: Ram Jhula + Parmarth Niketan + Triveni Ghat</p>
+            <ul class="font-body text-xs text-ink-muted flex flex-col gap-1 flex-1">
+              <li>• <strong>Ram Jhula</strong> – Iconic Ganga river views</li>
+              <li>• <strong>Lakshman Jhula area</strong> – Riverside (bridge status checked)</li>
+              <li>• <strong>Triveni Ghat</strong> – Evening Ganga Aarti</li>
+              <li>• <strong>Parmarth Niketan</strong> – Spiritual Ganga Aarti</li>
+              <li>• <strong>Neer Garh Waterfall</strong> – Nature &amp; waterfall</li>
+              <li>• <strong>Beatles Ashram</strong> – Art, history &amp; peace</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Filterable 6-Day Itinerary -->
+      <section id="itinerary" class="bg-cream-dark border-y-2 border-ink py-12">
+        <div class="max-w-[1200px] mx-auto px-8 flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="font-mono text-xs font-semibold text-teal uppercase">04 JAN — 09 JAN 2027</span>
+              <h2 class="font-display text-4xl font-bold text-ink">6-Day Adventure Schedule</h2>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter itinerary">
+              <button type="button" data-filter="all" aria-pressed="true" class="c-filter px-4 py-2 rounded-full border-2 border-ink bg-ink text-white font-body text-sm font-bold cursor-pointer">All 6 Days</button>
+              <button type="button" data-filter="dehradun" aria-pressed="false" class="c-filter px-4 py-2 rounded-full border-2 border-ink bg-white text-ink font-body text-sm font-bold cursor-pointer">Dehradun</button>
+              <button type="button" data-filter="mussoorie" aria-pressed="false" class="c-filter px-4 py-2 rounded-full border-2 border-ink bg-white text-ink font-body text-sm font-bold cursor-pointer">Mussoorie</button>
+              <button type="button" data-filter="rishikesh" aria-pressed="false" class="c-filter px-4 py-2 rounded-full border-2 border-ink bg-white text-ink font-body text-sm font-bold cursor-pointer">Rishikesh</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <details data-stop="all" class="c-day bg-white border-2 border-ink rounded-2xl p-5 shadow-pop-sm" open="">
+              <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-sun border-2 border-ink font-mono text-xs font-bold text-ink">DAY 01</span>
+                  <span class="font-display text-lg font-bold text-ink">Sikar &amp; Jaipur Departure</span>
+                </div>
+                <span class="material-symbols-outlined text-ink" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-sm text-ink-muted mt-3 pt-3 border-t-2 border-cream-dark">Board AC Tempo Traveller from Sikar (07:30 PM) or Jaipur (09:45 PM). Music, ice-breakers, and midnight highway dhaba chai.</p>
+            </details>
+
+            <details data-stop="dehradun mussoorie" class="c-day bg-white border-2 border-ink rounded-2xl p-5 shadow-pop-sm" open="">
+              <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-mint border-2 border-ink font-mono text-xs font-bold text-ink">DAY 02</span>
+                  <span class="font-display text-lg font-bold text-ink">Dehradun &amp; Mussoorie Climb</span>
+                </div>
+                <span class="material-symbols-outlined text-ink" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-sm text-ink-muted mt-3 pt-3 border-t-2 border-cream-dark">Explore FRI Campus and Robber's Cave in Dehradun, then drive up to Mussoorie for hillside hotel check-in and bonfire dinner.</p>
+            </details>
+
+            <details data-stop="mussoorie" class="c-day bg-white border-2 border-ink rounded-2xl p-5 shadow-pop-sm">
+              <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-sun-light border-2 border-ink font-mono text-xs font-bold text-ink">DAY 03</span>
+                  <span class="font-display text-lg font-bold text-ink">Mussoorie Full Day</span>
+                </div>
+                <span class="material-symbols-outlined text-ink" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-sm text-ink-muted mt-3 pt-3 border-t-2 border-cream-dark">Kempty Falls, Landour Bakehouse, Lal Tibba winterline sunset, and Mall Road evening stroll with the crew.</p>
+            </details>
+
+            <details data-stop="mussoorie rishikesh" class="c-day bg-white border-2 border-ink rounded-2xl p-5 shadow-pop-sm">
+              <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-sky border-2 border-ink font-mono text-xs font-bold text-ink">DAY 04</span>
+                  <span class="font-display text-lg font-bold text-ink">Rishikesh Camp &amp; Ganga Aarti</span>
+                </div>
+                <span class="material-symbols-outlined text-ink" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-sm text-ink-muted mt-3 pt-3 border-t-2 border-cream-dark">Cruise down to Shivpuri riverside Swiss camps, play beach volleyball, attend Triveni Ghat Ganga Aarti, and enjoy acoustic night.</p>
+            </details>
+
+            <details data-stop="rishikesh" class="c-day bg-white border-2 border-ink rounded-2xl p-5 shadow-pop-sm">
+              <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-sky border-2 border-ink font-mono text-xs font-bold text-ink">DAY 05</span>
+                  <span class="font-display text-lg font-bold text-ink">16km Rafting &amp; Return</span>
+                </div>
+                <span class="material-symbols-outlined text-ink" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-sm text-ink-muted mt-3 pt-3 border-t-2 border-cream-dark">16km Shivpuri-to-NIM white-water rafting, cliff jumping, Laxman Jhula cafés, and overnight return drive.</p>
+            </details>
+
+            <details data-stop="all" class="c-day bg-white border-2 border-ink rounded-2xl p-5 shadow-pop-sm">
+              <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-mint border-2 border-ink font-mono text-xs font-bold text-ink">DAY 06</span>
+                  <span class="font-display text-lg font-bold text-ink">Jaipur &amp; Sikar Drop</span>
+                </div>
+                <span class="material-symbols-outlined text-ink" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-sm text-ink-muted mt-3 pt-3 border-t-2 border-cream-dark">Morning drop at Jaipur (07:30 AM) and Sikar (10:00 AM) with a phone full of mountain reels.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dynamic Group Fare Calculator & WhatsApp Booking -->
+      <section id="calculator" class="max-w-[1200px] mx-auto px-8 py-12">
+        <div class="bg-white border-2 border-ink rounded-3xl p-8 shadow-pop-lg grid grid-cols-12 gap-8 items-center">
+          <div class="col-span-7 flex flex-col gap-6">
+            <div>
+              <span class="font-mono text-xs font-semibold text-teal uppercase">Live Fare Calculator</span>
+              <h2 class="font-display text-3xl font-bold text-ink">Customize Your Crew &amp; Lock Seats</h2>
+              <p class="font-body text-sm text-ink-muted mt-1">Book 4+ seats together to unlock ₹500/person instant group discount!</p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3">
+              <button type="button" data-city="Jaipur (06:30 PM)" class="c-city p-3 rounded-2xl border-2 border-ink bg-sun-light text-left cursor-pointer">
+                <div class="font-display text-base font-bold text-ink">Jaipur</div>
+                <div class="font-mono text-xs text-ink-muted">Sindhi Camp ·</div>
+              </button>
+              <button type="button" data-city="Sikar (08:30 PM)" class="c-city p-3 rounded-2xl border-2 border-ink bg-white text-left cursor-pointer">
+                <div class="font-display text-base font-bold text-ink">Sikar</div>
+                <div class="font-mono text-xs text-ink-muted">Piprali Circle ·</div>
+              </button>
+              <button type="button" data-city="Jhunjhunu (09:45 PM)" class="c-city p-3 rounded-2xl border-2 border-ink bg-white text-left cursor-pointer">
+                <div class="font-display text-base font-bold text-ink">Jhunjhunu</div>
+                <div class="font-mono text-xs text-ink-muted">Peeru Circle ·</div>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3">
+              <button type="button" data-tier="Quad" data-price="8499" class="c-tier p-3 rounded-2xl border-2 border-ink bg-mint text-left cursor-pointer">
+                <div class="font-display text-base font-bold text-ink">Quad</div>
+                <div class="font-mono text-sm font-semibold text-ink tabular-nums">₹6999</div>
+              </button>
+              <button type="button" data-tier="Triple" data-price="9499" class="c-tier p-3 rounded-2xl border-2 border-ink bg-white text-left cursor-pointer">
+                <div class="font-display text-base font-bold text-ink">Triple</div>
+                <div class="font-mono text-sm font-semibold text-ink tabular-nums">₹7499</div>
+              </button>
+              <button type="button" data-tier="Twin" data-price="10499" class="c-tier p-3 rounded-2xl border-2 border-ink bg-white text-left cursor-pointer">
+                <div class="font-display text-base font-bold text-ink">Twin</div>
+                <div class="font-mono text-sm font-semibold text-ink tabular-nums">₹7999</div>
+              </button>
+            </div>
+
+            <!-- Seat Counter -->
+            <div class="flex items-center justify-between bg-cream-dark border-2 border-ink rounded-2xl p-4">
+              <div>
+                <div class="font-display text-base font-bold text-ink">Number of Travelers</div>
+                <div class="font-mono text-xs text-teal font-semibold" id="discount-note">Add 3 more for ₹500/seat group off!</div>
+              </div>
+              <div class="flex items-center gap-3">
+                <button type="button" id="seat-minus" aria-label="Decrease travelers" class="w-10 h-10 rounded-full bg-white border-2 border-ink font-display text-xl font-bold text-ink cursor-pointer">-</button>
+                <span class="font-display text-2xl font-bold text-ink w-8 text-center tabular-nums" id="seat-count">1</span>
+                <button type="button" id="seat-plus" aria-label="Increase travelers" class="w-10 h-10 rounded-full bg-sun border-2 border-ink font-display text-xl font-bold text-ink cursor-pointer">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Summary Ticket -->
+          <div class="col-span-5 bg-teal text-white border-2 border-ink rounded-2xl p-6 shadow-pop flex flex-col gap-5">
+            <div class="flex items-center justify-between border-b-2 border-teal-dark pb-3">
+              <span class="font-mono text-xs font-semibold uppercase">Ghoomakad Pass</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-sun text-ink font-mono text-xs font-bold">04 JAN</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-sm text-cream" id="calc-summary">1 Seat · Sikar · Quad Sharing</span>
+              <span class="font-display text-4xl font-bold tabular-nums" id="calc-total">₹6999</span>
+              <span class="font-mono text-xs text-cream" id="calc-token">Token to confirm now: ₹2,000</span>
+            </div>
+            <ul class="flex flex-col gap-1.5 text-sm font-body text-cream">
+              <li>✓ AC Tempo Traveller (Sikar &amp; Jaipur)</li>
+              <li>✓ 3 Nights Stay + 6 Meals</li>
+              <li>✓ All places covered</li>
+            </ul>
+            <a id="calc-wa" href="https://wa.me/919829012345?text=Hey%20Ghoomakad!%20Book%201%20seat%20for%20Jan%204th%20(Sikar%2007%3A30%20PM%2C%20Quad%20Sharing%2C%20Total%20%E2%82%B98%2C499)." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-sun border-2 border-ink shadow-pop-sm hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-none transition-all font-body text-base font-bold text-ink">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+              <span>Lock Pass on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-ink text-white py-8 border-t-2 border-ink">
+      <div class="max-w-[1200px] mx-auto px-8 flex items-center justify-between gap-6">
+        <div class="flex flex-col gap-1">
+          <span class="font-display text-xl font-bold">Ghoomakad Roadtrips</span>
+          <span class="font-mono text-xs text-sky">Sikar · Jaipur · Dehradun · Mussoorie · Rishikesh · +91 98290 12345</span>
+        </div>
+        <a href="https://wa.me/919829012345?text=Hey%20Ghoomakad!%20Tell%20me%20more%20about%20the%20Jan%204th%20trip!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-sun border-2 border-ink font-body text-sm font-bold text-ink">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+          <span>WhatsApp Us</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // Live Countdown to Jan 4, 2027 19:30 IST
+      const targetDate = new Date('2027-01-04T19:30:00+05:30').getTime();
+      function tickCountdown() {
+        const now = Date.now();
+        const diff = Math.max(0, targetDate - now);
+        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const m = Math.floor((diff / (1000 * 60)) % 60);
+        const s = Math.floor((diff / 1000) % 60);
+        document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+        document.getElementById('cd-hrs').textContent = String(h).padStart(2, '0');
+        document.getElementById('cd-min').textContent = String(m).padStart(2, '0');
+        document.getElementById('cd-sec').textContent = String(s).padStart(2, '0');
+      }
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      // Interactive 3D Route Explorer
+      const routeData = {
+        jaipur: {
+          badge: 'STOP 01 · SINDHI CAMP, JAIPUR',
+          title: 'Jaipur Crew Boarding & Kickoff',
+          desc: 'Trip starts from Jaipur (Sindhi Camp / Narayan Singh Circle) at 06:30 PM on Jan 4th. Pick your window seat and roll toward Sikar.',
+          highlight: '06:30 PM Departure',
+          alt: '431m ASL'
+        },
+        sikar: {
+          badge: 'STOP 02 · PIPRALI CIRCLE, SIKAR',
+          title: 'Sikar Boarding & Roadtrip Playlist',
+          desc: 'Meet your trip captain at Piprali Circle at 08:30 PM. Welcome snack kit, ice-breaker games, and head toward Jhunjhunu.',
+          highlight: '08:30 PM Pickup',
+          alt: '427m ASL'
+        },
+        jhunjhunu: {
+          badge: 'STOP 03 · PEERU SINGH CIRCLE, JHUNJHUNU',
+          title: 'Jhunjhunu Pickup & Overnight Cruise',
+          desc: 'Final Rajasthan boarding at Peeru Singh Circle at 09:45 PM. Midnight highway dhaba chai pitstop on the way to Uttarakhand.',
+          highlight: 'Midnight Dhaba Chai',
+          alt: '323m ASL'
+        },
+        dehradun: {
+          badge: 'STOP 04 · DAY 2 SIGHTSEEING',
+          title: 'Dehradun — FRI, Robber’s Cave & Sahastradhara',
+          desc: 'Explore FRI Campus, Robber’s Cave (Gucchupani), Sahastradhara, Mindrolling Monastery, Tapkeshwar Temple & Indira Market.',
+          highlight: 'FRI + Cave + Springs',
+          alt: '640m ASL'
+        },
+        mussoorie: {
+          badge: 'STOP 05 · DAY 2 & DAY 3',
+          title: 'Mussoorie — Kempty Falls, Mall Road & Gun Hill',
+          desc: 'Kempty Falls, Company Garden, Mall Road, Gun Hill, Lal Tibba & Camel’s Back Road. Jan weather & slippery waterfall paths checked.',
+          highlight: 'Gun Hill & Lal Tibba',
+          alt: '2,005m ASL'
+        },
+        rishikesh: {
+          badge: 'STOP 06 · DAY 4 & DAY 5',
+          title: 'Rishikesh — Ram Jhula, Parmarth & Ganga Aarti',
+          desc: 'Ram Jhula, Parmarth Niketan, Triveni Ghat Ganga Aarti, Lakshman Jhula area (bridge status checked), Neer Garh Waterfall & Beatles Ashram.',
+          highlight: 'Ganga Aarti & Rafting',
+          alt: '372m ASL'
+        }
+      };
+
+      const routeTabs = document.querySelectorAll('.route-tab');
+      const routePins = document.querySelectorAll('.route-pin');
+      function selectRoute(key) {
+        const info = routeData[key];
+        if (!info) return;
+        routeTabs.forEach((t) => {
+          const active = t.dataset.route === key;
+          t.classList.toggle('bg-sun', active);
+          t.classList.toggle('shadow-pop-sm', active);
+          t.classList.toggle('bg-white', !active);
+        });
+        routePins.forEach((p) => {
+          const active = p.dataset.route === key;
+          p.classList.toggle('bg-sun', active);
+          p.classList.toggle('bg-white', !active);
+        });
+        document.getElementById('route-badge').textContent = info.badge;
+        document.getElementById('route-title').textContent = info.title;
+        document.getElementById('route-desc').textContent = info.desc;
+        document.getElementById('route-highlight').textContent = info.highlight;
+        document.getElementById('route-alt').textContent = info.alt;
+      }
+      routeTabs.forEach((tab) => tab.addEventListener('click', () => selectRoute(tab.dataset.route)));
+      routePins.forEach((pin) => pin.addEventListener('click', () => selectRoute(pin.dataset.route)));
+
+      // Itinerary Filter Pills
+      const filters = document.querySelectorAll('.c-filter');
+      const days = document.querySelectorAll('.c-day');
+      filters.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const f = pill.dataset.filter;
+          filters.forEach((b) => {
+            const active = b === pill;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.classList.toggle('bg-ink', active);
+            b.classList.toggle('text-white', active);
+            b.classList.toggle('bg-white', !active);
+            b.classList.toggle('text-ink', !active);
+          });
+          days.forEach((d) => {
+            const stops = (d.dataset.stop || '').split(' ');
+            const match = f === 'all' || stops.includes(f);
+            d.hidden = !match;
+            if (match && f !== 'all') d.open = true;
+          });
+        });
+      });
+
+      // Dynamic Fare Calculator
+      let city = 'Jaipur (06:30 PM)';
+      let tier = 'Quad';
+      let price = 8499;
+      let seats = 1;
+
+      function renderCalc() {
+        const discountPerSeat = seats >= 4 ? 500 : 0;
+        const total = (price - discountPerSeat) * seats;
+        const token = seats * 2000;
+        const shortCity = city.split(' ')[0];
+        document.getElementById('seat-count').textContent = seats;
+        document.getElementById('calc-summary').textContent =
+          seats + (seats === 1 ? ' Seat · ' : ' Seats · ') + shortCity + ' · ' + tier + ' Sharing';
+        document.getElementById('calc-total').textContent = '₹' + total.toLocaleString('en-IN');
+        document.getElementById('calc-token').textContent = 'Token to confirm now: ₹' + token.toLocaleString('en-IN');
+        document.getElementById('discount-note').textContent =
+          seats >= 4
+            ? 'Group discount applied! Saved ₹' + (seats * 500).toLocaleString('en-IN')
+            : 'Add ' + (4 - seats) + ' more for ₹500/seat group off!';
+        const msg = encodeURIComponent(
+          'Hey Ghoomakad! Book ' + seats + ' seat(s) for Jan 4th (' + city + ', ' + tier + ' Sharing, Total ₹' + total.toLocaleString('en-IN') + ').'
+        );
+        document.getElementById('calc-wa').href = 'https://wa.me/919829012345?text=' + msg;
+      }
+
+      document.querySelectorAll('.c-city').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          city = btn.dataset.city;
+          document.querySelectorAll('.c-city').forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('bg-sun-light', active);
+            b.classList.toggle('bg-white', !active);
+          });
+          renderCalc();
+        });
+      });
+
+      document.querySelectorAll('.c-tier').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tier = btn.dataset.tier;
+          price = Number(btn.dataset.price);
+          document.querySelectorAll('.c-tier').forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('bg-mint', active);
+            b.classList.toggle('bg-white', !active);
+          });
+          renderCalc();
+        });
+      });
+
+      document.getElementById('seat-minus').addEventListener('click', () => {
+        if (seats > 1) {
+          seats--;
+          renderCalc();
+        }
+      });
+      document.getElementById('seat-plus').addEventListener('click', () => {
+        if (seats < 12) {
+          seats++;
+          renderCalc();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
